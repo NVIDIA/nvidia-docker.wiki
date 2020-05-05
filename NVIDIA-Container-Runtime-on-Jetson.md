@@ -260,8 +260,12 @@ magic 7f454c460201010000000000000000000200b700
 mask ffffffffffffff00fffffffffffffffffeffffff
 ```
 
-If the flags does not include ‘F’ then the kernel is loading the interpreter lazily. The easiest fix is to have the binfmt-support package version >= 2.1.7, which automatically includes the --fix-binary (F) option. The other option is to run containers with /usr/bin/qemu-aarch64-static mounted inside the container:
+If the flags does not include ‘F’ then the kernel is loading the interpreter lazily. The easiest fix is to have the binfmt-support package version >= 2.1.7, which automatically includes the --fix-binary (F) option. With this in place, simply run the following command to update your flags:
+```
+docker run --rm --privileged multiarch/qemu-user-static --reset -p yes -c yes
+```
 
+The other option is to run containers with /usr/bin/qemu-aarch64-static mounted inside the container:
 ```
 # volume mount /usr/bin/qemu-aarch64-static
 docker run -it -v /usr/bin/qemu-aarch64-static:/usr/bin/qemu-aarch64-static -v /usr/local/cuda:/usr/local/cuda http://nvcr.io/nvidia/l4t-base:r32.3.1
