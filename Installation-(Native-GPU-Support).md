@@ -54,7 +54,7 @@ For instance, if you are creating your own custom CUDA container, you should use
 ENV NVIDIA_VISIBLE_DEVICES all
 ENV NVIDIA_DRIVER_CAPABILITIES compute,utility
 ```
-These environment variables are already set in our official images pushed to [Docker Hub](https://gitlab.com/nvidia/cuda/blob/ubuntu16.04/9.0/base/Dockerfile#L31-32).
+These environment variables are already set in our official images pushed to [Docker Hub](https://gitlab.com/nvidia/container-images/cuda/blob/master/dist/11.0/ubuntu20.04-x86_64/base/Dockerfile#L27-29).
 
 For a Dockerfile using the NVIDIA Video Codec SDK, you should use:
 ```dockerfile
