@@ -17,7 +17,3 @@
   * [MPS (Experimental)](MPS-(EXPERIMENTAL))
 * [[NGC]]
 * [[Third-party]]
-
-**Tutorials**
-* [[Deploy on Amazon EC2]]
-* [[Deploy on Azure]]
