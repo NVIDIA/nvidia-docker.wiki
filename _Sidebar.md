@@ -5,7 +5,7 @@
 * [Container images](Frequently-Asked-Questions#container-images)
 * [Ecosystem enablement](Frequently-Asked-Questions#ecosystem-enablement)
 
-**Version 1.0 (Deprecated)**
+**Version 1.0 (Not supported)**
 * [Installation](Installation-(version-1.0))
 * [[nvidia-docker]]
 * [[nvidia-docker-plugin]]
