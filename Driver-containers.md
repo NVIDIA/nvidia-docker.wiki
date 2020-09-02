@@ -1,5 +1,3 @@
-**Note that the features described below are currently beta**.
-
 ## Description
 
 NVIDIA driver container images are available through the [NVIDIA public hub repository](https://hub.docker.com/r/nvidia/driver).
@@ -18,12 +16,12 @@ The list of prerequisites for running a driver container is described below.
 1. Ubuntu 16.04, Ubuntu 18.04 or Centos 7 with the IPMI driver enabled and the Nouveau driver disabled
 1. NVIDIA GPU with Architecture > Fermi (2.1)
 1. A [supported version of Docker](https://github.com/NVIDIA/nvidia-docker/wiki/Frequently-Asked-Questions#which-docker-packages-are-supported) 
-1. The [NVIDIA Container Runtime for Docker](https://github.com/NVIDIA/nvidia-docker/wiki/Installation-(version-2.0)) configured with the `root` option
+1. The [NVIDIA Container Toolkit for Docker](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/overview.html) configured with the `root` option
 1. If you are running Ubuntu 18.04 with an AWS kernel, you also need to enable the `i2c_core` kernel module
 
 ## Configuration
 
-You will need to update the NVIDIA Container Toolkit config file so that the `root` directive points to the driver container:
+You will need to update the NVIDIA Container Toolkit config file (`/etc/nvidia-container-runtime/config.toml`) so that the `root` directive points to the driver container:
 ```
 disable-require = false
 #swarm-resource = "DOCKER_RESOURCE_GPU"
