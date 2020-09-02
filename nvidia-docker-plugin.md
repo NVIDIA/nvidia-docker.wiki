@@ -1,3 +1,5 @@
+**v1.0 is no longer supported. This page is retained here for historical purposes**
+
 ## Description
 
 `nvidia-docker-plugin` is a [Docker Engine plugin](https://docs.docker.com/engine/extend/plugins/) designed to ease the process of deploying GPU-aware containers in heterogeneous environments. It acts as a daemon process, discovering host driver files and GPU devices and answers to volume mount requests originating from the Docker daemon.
