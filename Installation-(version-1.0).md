@@ -1,3 +1,5 @@
+**v1.0 is no longer supported. This page is retained here for historical purposes**
+
 ## Prerequisites
 
 The list of prerequisites for running `nvidia-docker` is described below.  
