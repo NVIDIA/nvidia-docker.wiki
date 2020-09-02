@@ -13,7 +13,7 @@
 
 **Container images**
 * [[Docker Hub]]
-  * [Driver (Beta)](Driver-containers)
+  * [Driver](Driver-containers)
   * [MPS (Experimental)](MPS-(EXPERIMENTAL))
 * [[NGC]]
 * [[Third-party]]
