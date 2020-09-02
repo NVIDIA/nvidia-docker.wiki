@@ -1,3 +1,5 @@
+**v1.0 is no longer supported. This page is retained here for historical purposes**
+
 ## Description
 
 `nvidia-docker` is a thin wrapper on top of `docker` and act as a drop-in replacement for the `docker` command line interface. This binary is provided as a convenience to automatically detect and setup GPU containers leveraging NVIDIA hardware. Refer to the [internals](https://github.com/NVIDIA/nvidia-docker/wiki/Internals) section if you don't intend to use it.
