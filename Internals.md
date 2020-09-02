@@ -1,4 +1,5 @@
-**This section was kept for archiving reasons, it doesn't necessarily reflect nvidia-docker 2.0.**
+**This section was kept for historical reasons, it doesn't necessarily reflect the current architecture. 
+Refer to the official product documentation [repository](https://docs.nvidia.com/datacenter/cloud-native/index.html) for more recent information**
 
 In this section, we will dive into the internals of nvidia-docker 1.0 to explain the problems we are solving, and how. We will also present other options for solving these problems when possible.  
 
