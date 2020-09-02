@@ -5,10 +5,6 @@
 * [Container images](Frequently-Asked-Questions#container-images)
 * [Ecosystem enablement](Frequently-Asked-Questions#ecosystem-enablement)
 
-**Introduction**
-* [[What is Docker?]]
-* [[Motivation]]
-
 **Native GPU Support**
 * [Installation](Installation-(Native-GPU-Support))
 * [Usage](Installation-(Native-GPU-Support)#usage)
