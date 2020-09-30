@@ -15,7 +15,7 @@ The recommended way is to use your [package manager](https://docs.nvidia.com/dat
 When no packages are available, you should use an official ["runfile"](http://www.nvidia.com/object/unix.html).
 
 Alternatively, the NVIDIA driver can be deployed through a container.\
-Refer to the [documentation](https://github.com/NVIDIA/nvidia-docker/wiki/Driver-containers) for more information.
+Refer to the [documentation](https://docs.nvidia.com/datacenter/cloud-native/driver-containers/overview.html) for more information.
 
 #### I'm getting `The following signatures were invalid: EXPKEYSIG` while trying to install the packages, what do I do?
 Make sure you fetched the latest GPG key from the repositories. Refer to the [repository instructions](https://nvidia.github.io/nvidia-docker/) for your distribution.
