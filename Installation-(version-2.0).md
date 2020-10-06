@@ -1,3 +1,9 @@
+# This page is deprecated. 
+Follow the official instructions on the user guide: [https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker)
+
+The content on this page is stored for historical context. 
+
+
 ## Prerequisites
 
 The list of prerequisites for running nvidia-docker 2.0 is described below.  
